@@ -1,1 +1,1 @@
-这部分的改进对应项目中的 sprider_JD_MT 包下的代码
+这部分的改进对应项目中的 sprider_JD_Cluster 包下的代码
