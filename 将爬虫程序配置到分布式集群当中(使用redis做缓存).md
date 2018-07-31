@@ -50,3 +50,5 @@
 	1)将获取pid的方法独立出来,作为 master主程序, 将获取的pid存入redis当中
 	2)将解析pid的方法独立出来, 作为salves程序, 从redis中获取pid, 然后解析
 	3)将不同的程序布置到不同的服务器中
+
+这部分程序具体对应到sprider_JD_Cluster 包下
